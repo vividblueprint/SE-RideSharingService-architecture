@@ -37,7 +37,6 @@
   graph BT
     A(Name: AKTAR MST SHAMIMA\nID: 2022272110008) --> B(Contributors)
     C(Name: MIA MD SHMIM\nID: 2022272110001) --> B
-    D(Name: JONY MD MONIR HOSEN\nID: 2022272110005) --> B
 ```
 
 ```mermaid
